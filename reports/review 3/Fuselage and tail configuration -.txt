@@ -1,0 +1,87 @@
+Fuselage and tail configuration :- 
+
+	Fuselage :-
+	1. Length (m)
+	2. Length of the nose 
+	3. Length of cockpit 
+	4. Length of tail cone 
+	5. Length of payload compartment 
+	6. Length of mid-fuselage- 
+	7. Upseep angle 
+	8. Fuselage closure angle 
+	9. Shape and size of cabin 
+	10. Arrangement of payload and auxillary equipement 
+	11. cockpit 
+	12. Number and arragment of seats 
+	13. Cockpit instrumnets 
+	14. Vision 	
+	15. Construction and other details 
+	16. Length (ln/wingspan (b)) 
+	17. l_nose/l_f 
+	18. l_cockpit/l_f
+	19. l_tailcone/l_f
+	
+	Tail Selection:
+	1. type of horizontal tail 
+	2. Platform shape 	
+	3. Air foil- 	
+	4. Span 
+	5. Root cord
+	6. Tip cord
+	7.  Area 
+	8. Swwep 
+	9. incidence 
+	10. Elevator area 
+	11. Tab area
+	12. Aspect ratio 
+	13. Taper ratio 
+	14. Elevator area/ Tail area
+	15. Tab area/ elevator area
+	16. tail rea/ wing area
+	17. elevator chord / tail chord 
+	18. Loaction of H_tail 
+	19. Type of control and aerodynamic balancing 
+	20. Construction and other details 
+
+Selection of Power plant, landing gear, etc		
+	Powerplant Selection 
+	1. Engine rating 
+	2. Weight of powerplant 
+	3. Overall dimension of the engine 
+	4. Diameter	
+	5. length 	
+	6. Engine center of gravity 
+	7. Special accessories and controlls 
+	8. Intake/ propeller details 	
+
+	Landing Gear Selection 
+	1. Type of Landing gear 
+	2. Numebr and size of wheel 
+	3. Tyre pressure 	
+	4. Wheelbase 	
+	5. Wheel tread 	
+	6. Loaction of landing gear 	
+	7. Means to reduce landing run and other details
+
+Aircraft and aircraft componets drag estimation 
+	1. calculation of drag(i.e wave drag, skin friction drags, lift induced drag, interfence drag andd parasitic drag) 
+	2. drag at landing 
+	3. drag at take-off	
+	4. drag at cruise 	
+	5. all the comparative graphs 
+
+Aircraft detailed performance calcualtion 
+	Length of take-off run: 
+	1. Ground run(S1) : 
+	2. Transition run (S2): 
+	3. Climbing (S3) : 
+	 
+	Length of Landing run : 
+	1. Descend(S_a) : 
+	2. Transition (S_b) : 
+	3. Ground run (S_c) : 
+	
+	V-n diagram for the design study 
+	Gust and manoeuvrability envelopes 
+	Critical loading performance and final V-n graph calculation 
+	Structural design study -Theory approach 
